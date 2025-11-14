@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5448852473772918457
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6609830998362524645}
+  - component: {fileID: 8094139918936777314}
+  m_Layer: 0
+  m_Name: WallSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6609830998362524645
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5448852473772918457}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8094139918936777314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5448852473772918457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f51606cd5f1719a4b982174919c8abdc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WallSpawner
+  player: {fileID: 6609830998362524645}
+  wallPrefab: {fileID: 5562786215579072727, guid: 14c12cf624b007540af50fbee6a4af80, type: 3}
+  initialSpacing: 6
+  minSpacing: 3
+  doubleWallGap: 2.5
+  visibleDistance: 60
+  despawnDistance: 5
+  startOffset: 10
+  difficultyIncreaseInterval: 10
+  doubleWallChance: 0.1
+  doubleWallChanceIncrease: 0.05
+  spacingDecrease: 0.3
+  blueMaterials:
+  - {fileID: 2100000, guid: 39a976d3321e1274b83293a420355eb6, type: 2}
+  redMaterials:
+  - {fileID: 2100000, guid: 8e83409c3c243f5428dfaec349c38c6b, type: 2}
+  greenMaterials:
+  - {fileID: 2100000, guid: 72ab61f45a00dbc4cb3832faed61acb6, type: 2}
+  difficulty: 0
+  randomValueWallType: 0
