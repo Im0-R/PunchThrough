@@ -47,7 +47,7 @@ MonoBehaviour:
   player: {fileID: 6609830998362524645}
   wallPrefab: {fileID: 5562786215579072727, guid: 14c12cf624b007540af50fbee6a4af80, type: 3}
   initialSpacing: 6
-  minSpacing: 3
+  minSpacing: 4
   doubleWallGap: 2.5
   visibleDistance: 60
   despawnDistance: 5

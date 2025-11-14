@@ -10,7 +10,7 @@ public class PlayerController : MonoBehaviour
     public float acceleration = 2f;
     public float minSpeed = 1.0f;
 
-    [Header("Combat")]
+    [Header("Punch Stats")]
     public float punchCooldown = 0.3f;
     public float punchActiveTime = 0.2f;
 
@@ -154,6 +154,7 @@ public class PlayerController : MonoBehaviour
 
     void SlowDown()
     {
+        maxSpeed -= 0.4f;
         currentSpeed = Mathf.Max(minSpeed, currentSpeed * 0.5f);
     }
 }

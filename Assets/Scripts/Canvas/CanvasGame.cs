@@ -15,16 +15,27 @@ public class CanvasGame : MonoBehaviour
     public void HandleComboText()
     {
         comboText.text = "Combo: " + GameManager.Instance.GetCombo().ToString();
+        if (comboText.transform.localScale.x > 1.0f)
+        {
+            comboText.transform.localScale -= Vector3.one * Time.deltaTime * 2.5f;
+        }
     }
     public void HandleScoreText()
     {
-        scoreText.text = "Score: " + GameManager.Instance.GetScore().ToString();
+
+        scoreText.text = GameManager.Instance.GetScore().ToString() + "x";
     }
     public void HandleTimerText(float timeRemaining)
     {
         int minutes = Mathf.FloorToInt(timeRemaining / 60f);
         int seconds = Mathf.FloorToInt(timeRemaining % 60f);
         timerText.text = minutes + ":" + seconds;
-        Debug.Log("Timer updated: " + timeRemaining);
+    }
+    public void AnimComboText()
+    {
+        // Increase the scale of the combo text when called
+        comboText.transform.localScale += Vector3.one * 0.3f;
+        comboText.transform.localScale = Vector3.Min(comboText.transform.localScale, Vector3.one * 2.0f);
+
     }
 }

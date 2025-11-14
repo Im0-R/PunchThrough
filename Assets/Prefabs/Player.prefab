@@ -791,14 +791,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 53abb0dc0c8542447ba4276ac109208a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  maxSpeed: 5
+  maxSpeed: 7
   currentSpeed: 0
-  acceleration: 2
+  acceleration: 2.5
   minSpeed: 1.5
   punchCooldown: 0.1
-  punchActiveTime: 0.2
-  maxHealth: 5
-  currentHealth: 0
+  punchActiveTime: 0.25
   punchHitbox: {fileID: 6671142685347662186}
 --- !u!1 &3232621352576578328
 GameObject:

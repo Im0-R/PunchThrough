@@ -5,7 +5,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     [SerializeField] public GameTimer gameTimer;
-
+    private CanvasGame canvasGame;
     [Header("Player Stats")]
     public int score = 0;
     public int combo = 0;
@@ -20,11 +20,25 @@ public class GameManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
     }
-
+    void Start()
+    {
+        canvasGame = FindAnyObjectByType<CanvasGame>();
+        if (canvasGame == null)
+        {
+            Debug.LogError("CanvasGame not found in the scene.");
+        }
+    }
 
     public void AddScore(int amount)
     {
-        score += amount;
+
+        int scaledAmount = amount * (1 + combo / 5);
+        score += amount * scaledAmount;
+
+        if (canvasGame != null)
+        {
+            canvasGame.AnimComboText();
+        }
     }
 
     public void ResetScore()

@@ -3,7 +3,7 @@ using UnityEngine.Events;
 
 public class GameTimer : MonoBehaviour
 {
-    public float levelDuration = 60f; // 60 sec
+    public float levelDuration = 60f; // in seconds
     private float currentTime;
 
     public bool IsRunning { get; private set; }
@@ -25,6 +25,7 @@ public class GameTimer : MonoBehaviour
 
         if (currentTime <= 0f)
         {
+            //End the timer
             currentTime = 0f;
             IsRunning = false;
             OnTimerEnd?.Invoke();

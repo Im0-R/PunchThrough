@@ -23,6 +23,7 @@ public class Wall : MonoBehaviour
 
     public void Explode()
     {
+        //Create wall pieces and apply explosion force
         if (exploded) return;
         exploded = true;
 
@@ -50,7 +51,7 @@ public class Wall : MonoBehaviour
 
             Destroy(piece, pieceLifetime);
         }
-        GameManager.Instance.GetPlayer().maxSpeed += 0.1f; // Increase player speed on wall explosion
+        GameManager.Instance.GetPlayer().maxSpeed += 0.15f; // Increase player speed on wall explosion
         WallSpawner spawner = FindObjectOfType<WallSpawner>();
         if (spawner != null)
             spawner.SpawnNextWall();
